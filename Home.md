@@ -92,4 +92,3 @@ olefile documentation
 - [[Contribute]], Suggest Improvements or Report Issues
 - [[OLE_Overview]]
 - [[API]] and Usage
-
